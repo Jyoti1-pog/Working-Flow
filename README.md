@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AdPersonalize — Troopod AI PM Assignment
 
 AI pipeline that takes an ad creative + landing page URL and generates a CRO-personalized version of the landing page.
@@ -90,3 +91,6 @@ PYTHON_SERVICE_URL=http://localhost:5000
 - **Playwright Service** → Railway / Render / any Node host
 - **Python Service** → Railway / Render / any Python host
 - **Supabase** → hosted (no deploy needed)
+=======
+# Working-Flow
+>>>>>>> d6d0ee517becf3df6c708979a3dfe02be6a3b3e5
